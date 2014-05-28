@@ -30,7 +30,7 @@ if (typeof peter !== 'undefined') {
 console.log('bruce is the ' + bruce);
 ```
 如上面所见，`var`所声明的变量在一个函数内有效，及其作用域是函数级的。但这样，会导致一些问题：
-```
+```javascript
 // for的情况
 for (var i = 0; i < 7; i++) {
   var jieCao_of_liujing = -10000;
