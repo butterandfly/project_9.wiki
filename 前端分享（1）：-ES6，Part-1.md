@@ -2,7 +2,7 @@
 即ECMAScript Harmony，ECMAScript的下一版本，正式版会在2014年底发布。
 
 ## 开始使用
-虽然es6还没有正式发布，但不管是浏览器，还是node，都已经实验性地支持es6的新特性。为了演示的方面，下面的例子会用node来运行。
+虽然es6还没有正式发布，但不管是浏览器，还是node，都已经实验性地支持es6的新特性。为了演示的方面，下面的例子会用node来运行。  
 这里使用的node是最新版的v0.11.13，在运行node的时候需要加上两个参数`--harmony`和`--use_strict`，即：
 ```
 node --harmony --use_strict blablabla.js
