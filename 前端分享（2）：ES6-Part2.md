@@ -1,5 +1,5 @@
 ## 新的数据结构：map与set
-相比之前的只有对象与数组，es6给我们带来了一些更为严禁的数据结构。首先是与对象很相识的map。
+相比之前的只有对象与数组，es6给我们带来了一些更为严谨的数据结构。首先是与对象很相识的map。
 ### map
 我们可以直接通过一个例子来说明：
 ```javascript
@@ -43,3 +43,16 @@ console.log(primes.size);
 * delete(value)：删除某个值。
 * has(value)：返回一个布尔值，表示该值是否为set的成员。
 * clear()：清除所有成员。
+
+## 多值返回
+ES6中，可以让表达式或函数返回多个值；这跟golang或python的用法十分类似。
+```javascript
+var [width, height] = [800, 600];
+
+console.log('width: ', width);
+console.log('height: ', height);
+```
+
+上面来看似乎意义不大，但函数的多值返回则极其有意义。这跟golang与python很相似：
+```
+```
