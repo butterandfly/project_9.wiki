@@ -46,4 +46,24 @@ gulp.task('catcss', function() {
 gulp catcss
 ```
 
-  现在终端应该会输出一些成功信息。试试查看css目录下的app.css文件，里面就是datepicker.css与dropdown.css的内容。
+  终端应该会输出一些成功信息。试试查看css目录下的app.css文件，里面就是datepicker.css与dropdown.css的内容。
+  现在我们研究一下gulpfile.js里面的代码。
+```javascript
+gulp.task('catcss', function() {
+```
+  gulp模块中的`.task`方法用于定义一个任务，第一个参数是任务名，第二个参数是任务执行的内容（function）。
+
+```
+gulp.src('./css/*.css')
+```
+  `gulp.src`方法通过表达式匹配到一系列文件，这里我们得到css目录下的所有css文件。
+  
+```
+.pipe(concat('app.css'))
+```
+Gulp中的`.pipe`与unix下面的“管道”(|，或pipe)非常类似。这里我们把`gulp.src('./css/*.css')`中得到的内容用过管道传输给concat模块处理；完成后会把`gulp.src`中所有文件的内容合并，并保存在app.css文件中。
+
+```
+.pipe(gulp.dest('./css/'))
+```
+`gulp.dest`方法指明一个目标目录，上一个pipe中得到的文件在目标目录里生成。
