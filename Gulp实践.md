@@ -67,3 +67,31 @@ Gulp中的`.pipe`与unix下面的“管道”(|，或pipe)非常类似。这里�
 .pipe(gulp.dest('./css/'))
 ```
 `gulp.dest`方法指明一个目标目录，上一个pipe中得到的文件在目标目录里生成。
+
+#### 完善
+上面我们学会了怎么用gulp合并所有css文件，但实际中css的目录可能不是这样。对于一个大的前端项目，代码更应按照模块来放置。  
+在项目下我们建立一个名为components的目录，而每个模块都作为一个目录放在components下面；模块对应的js、css、模板文件都放在模块目录下。所以当前的目录结构如下：
+```bash
+components
+└── datepicker
+    └── datepicker.css
+```
+
+另外，我们把合并后的css文件放在source目录下；所以，gulpfile.js要做如下的修改：
+```
+// gulpfile.js
+
+var gulp = require('gulp');
+// concat模块用于并接文件内容
+var concat = require('gulp-concat');
+
+// 该任务用于合并所有css文件到app.css中
+gulp.task('catcss', function() {
+  gulp.src('./component/*/*.css')
+    .pipe(concat('app.css'))
+    .pipe(gulp.dest('./source/'))
+});
+```
+
+### 使用gulp压缩css(uglify)
+压缩css也是grunt常见的工作之一，这里我们亦尝试用gulp来代替。
