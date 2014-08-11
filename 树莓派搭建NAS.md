@@ -18,7 +18,7 @@ NAS的核心功能包括：
 * 因该硬盘使用的是ntfs格式，所以我们需要安装一个支持ntfs的软件包
 
 #### 开机自动挂载移动硬盘
-编写中......
+一个很简单的方法是修改`/etc/fstab`，详细见：http://community.linuxmint.com/tutorial/view/1513
 
 ## 文件共享
 ### 使用samba
