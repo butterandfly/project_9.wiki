@@ -29,3 +29,18 @@ game.physics.startSystem(Phaser.Physics.P2JS);
 // 设置全局的弹性
 game.physics.p2.defaultRestitution = 0.8;
 ```
+
+## 控制
+### 键盘
+#### 方向
+在`create`中创建一个cursor
+```
+cursors = game.input.keyboard.createCursorKeys();
+```
+
+然后在update中使用：
+```
+    if (cursor.left.isDown) {
+
+    }
+```
