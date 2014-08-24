@@ -19,6 +19,8 @@ function create() {
 ```
 
 ## 使用p2
+
+### 设置
 首先你得开启物理引擎：
 ```
 game.physics.startSystem(Phaser.Physics.P2JS);
@@ -28,6 +30,31 @@ game.physics.startSystem(Phaser.Physics.P2JS);
 ```
 // 设置全局的弹性
 game.physics.p2.defaultRestitution = 0.8;
+```
+
+### 将sprite物理化
+```
+game.physics.p2.enable(sprite);
+```
+
+### 移动
+```
+// 设置向下的速度
+sprite.body.moveDown(300);
+```
+
+```
+// 速度归零
+sprite.body.setZeroVelocity();
+```
+
+### body的常用设置：
+```
+// 0抗阻
+sprite.body.setZeroDamping();
+
+// 修正旋转
+sprite.body.fixedRotation = true;
 ```
 
 ## 控制
