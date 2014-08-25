@@ -44,6 +44,16 @@ game.physics.p2.enable(sprite);
 // 注意物理化后该sprite的anchor会改为在中心
 ```
 
+### 设置sprite的边界
+```
+// 清空shape
+sprite.body.clearShapes()
+// 添加圆形边界
+sprite.setCircle(5)
+// 或添加多边形边界
+sprite.body.loadPolygon('physicsData', 'bunny');
+```
+
 ### 移动
 ```
 // 设置向下的速度
