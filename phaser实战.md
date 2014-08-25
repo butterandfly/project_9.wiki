@@ -55,10 +55,13 @@ sprite.setCircle(5)
 sprite.body.loadPolygon('physicsData', 'bunny');
 ```
 
-### 移动
+### 移动与旋转
 ```
 // 设置向下的速度
 sprite.body.moveDown(300);
+
+// 设置向左的旋转速度
+sprite.body.rotateLeft(5);
 ```
 
 ```
