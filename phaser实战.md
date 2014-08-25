@@ -33,6 +33,13 @@ game.load.spritesheet('chain', './chain.png', 16, 26);
 game.stage.backgroundColor = '#eeeeee';
 ```
 
+## Sprite
+### z轴
+```
+// 将sprite的显示放在最上层
+sprite.bringToTop()
+```
+
 ## 使用p2
 
 ### 设置
