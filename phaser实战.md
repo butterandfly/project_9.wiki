@@ -40,7 +40,8 @@ game.physics.p2.defaultRestitution = 0.8;
 
 ### 将sprite物理化
 ```
-game.physics.p2.enable(sprite);
+// 第二个参数为true的话能开启debug模式
+game.physics.p2.enable(sprite, true);
 // 注意物理化后该sprite的anchor会改为在中心
 ```
 
@@ -65,6 +66,12 @@ sprite.body.moveDown(300);
 sprite.body.setZeroVelocity();
 ```
 
+### body的信息
+取得body所属的sprite名称：
+```
+body.parent.sprite.key
+```
+
 ### body的常用设置：
 ```
 // 0抗阻
@@ -75,6 +82,19 @@ sprite.body.fixedRotation = true;
 ```
 
 ## 控制
+### 点击
+监听点击：
+```
+// clickSomething是响应事件
+game.input.onDown.add(clickSomething, this);
+```
+
+#### 命中测试
+```
+// 返回数组内的命中的body，pointer为click事件的参数
+var bodies = game.physics.p2.hitTest(pointer.position, [bunny]);
+```
+
 ### 键盘
 #### 方向
 在`create`中创建一个cursor
