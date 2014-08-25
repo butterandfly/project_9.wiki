@@ -19,9 +19,18 @@ function create() {
 ```
 
 ## 加载资源
-加载边界：
 ```
+// 加载边界
 game.load.physics('physicsData', './sprites.json');
+
+// 加载sheet
+game.load.spritesheet('chain', './chain.png', 16, 26);
+```
+
+## 基本设置
+```
+// 背景色
+game.stage.backgroundColor = '#eeeeee';
 ```
 
 ## 使用p2
