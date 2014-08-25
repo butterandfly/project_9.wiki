@@ -18,6 +18,12 @@ function create() {
 }
 ```
 
+## 加载资源
+加载边界：
+```
+game.load.physics('physicsData', './sprites.json');
+```
+
 ## 使用p2
 
 ### 设置
