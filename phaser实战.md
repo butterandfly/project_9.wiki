@@ -45,6 +45,9 @@ game.physics.startSystem(Phaser.Physics.P2JS);
 ```
 // 设置全局的弹性
 game.physics.p2.defaultRestitution = 0.8;
+
+// 重力
+game.physics.p2.gravity.y = 1200;
 ```
 
 ### 将sprite物理化
@@ -62,6 +65,11 @@ sprite.body.clearShapes()
 sprite.setCircle(5)
 // 或添加多边形边界
 sprite.body.loadPolygon('physicsData', 'bunny');
+```
+
+### 添加约束(constrain)
+```
+var revolute = game.physics.p2.createRevoluteConstraint(lastComp, [0, -height/2], newComp, [0, height/2], maxForce);
 ```
 
 ### 移动与旋转
