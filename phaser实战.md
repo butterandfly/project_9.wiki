@@ -41,6 +41,7 @@ game.physics.p2.defaultRestitution = 0.8;
 ### 将sprite物理化
 ```
 game.physics.p2.enable(sprite);
+// 注意物理化后该sprite的anchor会改为在中心
 ```
 
 ### 移动
