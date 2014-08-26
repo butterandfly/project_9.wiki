@@ -31,6 +31,9 @@ game.load.spritesheet('chain', './chain.png', 16, 26);
 ```
 // 背景色
 game.stage.backgroundColor = '#eeeeee';
+
+// 游戏边界
+game.world.setBounds(0, 0, 1920, 1000);
 ```
 
 ## Sprite
@@ -106,6 +109,11 @@ sprite.body.setZeroDamping();
 
 // 修正旋转
 sprite.body.fixedRotation = true;
+```
+
+## 镜头
+```
+game.camera.follow(sprite);
 ```
 
 ## 控制
