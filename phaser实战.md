@@ -67,7 +67,14 @@ game.physics.p2.enable(sprite, true);
 // 注意物理化后该sprite的anchor会改为在中心
 ```
 
-### 设置sprite的边界
+
+### 设置sprite的body
+静止：
+```
+sprite.body.static = true;
+```
+
+边界：
 ```
 // 清空shape
 sprite.body.clearShapes()
