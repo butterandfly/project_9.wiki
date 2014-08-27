@@ -19,6 +19,13 @@ var renderer = PIXI.autoDetectRenderer(400, 300);
     }
 ```
 
+## Renderer
+属性：
+```
+renderer.width;
+renderer.height;
+```
+
 ## 创建精灵
 ```
 // 加载图片
