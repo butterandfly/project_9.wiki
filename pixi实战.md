@@ -1,0 +1,39 @@
+## Beginning
+创建舞台(stage)，这是显示的根：
+```
+var stage = new PIXI.Stage(0xffffff);
+```
+
+创建renderer: 
+```
+// 浏览器支持webgl的情况会得到WebglRenderer，否则得到CanvasRenderer
+var renderer = PIXI.autoDetectRenderer(400, 300);
+```
+
+开始：
+```
+    requestAnimFrame( animate );
+    function animate() {
+        requestAnimFrame( animate );
+        renderer.render(stage);
+    }
+```
+
+## 创建精灵
+```
+// 加载图片
+var texture = PIXI.Texture.fromImage("bunny.png");
+// 通过图片创建精灵
+var bunny = new PIXI.Sprite(texture);
+
+// 设置锚点
+bunny.anchor.x = 0.5;
+bunny.anchor.y = 0.5;
+
+// 设置位置
+bunny.position.x = 200;
+bunny.position.y = 150;
+
+// 把精灵添加到舞台中
+stage.addChild(bunny);
+```
