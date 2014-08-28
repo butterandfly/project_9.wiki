@@ -44,3 +44,22 @@ bunny.position.y = 150;
 // 把精灵添加到舞台中
 stage.addChild(bunny);
 ```
+
+## 输入
+### 点击
+```
+stage.mousedown = stage.touchstart = function(e) {
+  // 点击坐标
+  e.global.x;
+  e.global.y;
+}
+```
+
+### 鼠标/触摸移动
+```
+stage.mousemove = stage.touchmove = function(e) {
+  // 点击坐标
+  e.global.x;
+  e.global.y;
+}
+```
