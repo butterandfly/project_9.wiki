@@ -46,6 +46,11 @@ stage.addChild(bunny);
 ```
 
 ## 输入
+### 启用sprite的交互
+```
+sprite.interactive = true;
+sprite.hitArea = new PIXI.Rectangle(0, 0, 100, 100);
+```
 ### 点击
 ```
 stage.mousedown = stage.touchstart = function(e) {
@@ -58,7 +63,7 @@ stage.mousedown = stage.touchstart = function(e) {
 ### 鼠标/触摸移动
 ```
 stage.mousemove = stage.touchmove = function(e) {
-  // 点击坐标
+  // 该坐标是相对父object的位置
   e.global.x;
   e.global.y;
 }
