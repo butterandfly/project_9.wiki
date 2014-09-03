@@ -26,6 +26,21 @@ renderer.width;
 renderer.height;
 ```
 
+## 加载资源
+```
+// create an array of assets to load
+var assetsToLoader = [ "SpriteSheet.json"];
+	
+// create a new loader
+loader = new PIXI.AssetLoader(assetsToLoader);
+	
+// use callback
+loader.onComplete = onAssetsLoaded
+	
+//begin load
+loader.load();
+```
+
 ## 创建精灵
 ```
 // 加载图片
@@ -43,6 +58,11 @@ bunny.position.y = 150;
 
 // 把精灵添加到舞台中
 stage.addChild(bunny);
+```
+
+## 动画
+```
+var animation = new PIXI.MovieClip(textureArray);
 ```
 
 ## 输入
