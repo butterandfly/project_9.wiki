@@ -27,14 +27,20 @@ renderer.height;
 ```
 
 ## 加载资源
+注意用TexturePacker生成sheet的时候图片的长宽要设置为2的倍数，不然会报错。
 ```
 // create an array of assets to load
 var assetsToLoader = [ "SpriteSheet.json"];
 	
-// create a new loader
+// 创建一个新的loader
 loader = new PIXI.AssetLoader(assetsToLoader);
+
+// 加载每一项的回调
+loader.onProgress = function() {
+  // dealing
+}
 	
-// use callback
+// 全部资源都加载成功时：
 loader.onComplete = onAssetsLoaded
 	
 //begin load
@@ -88,3 +94,4 @@ stage.mousemove = stage.touchmove = function(e) {
   e.global.y;
 }
 ```
+
