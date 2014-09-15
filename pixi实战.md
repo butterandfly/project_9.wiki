@@ -66,6 +66,23 @@ bunny.position.y = 150;
 stage.addChild(bunny);
 ```
 
+## 几何图案
+```
+    // 画一个方形
+    var g = new PIXI.Graphics();
+    g.lineStyle(5);
+    g.beginFill(0xffffff, 1.0);
+    g.drawRect(0, 0, 100, 100);
+    // 默认会有padding，通过设置将padding消去
+    g.boundsPadding = 0;
+```
+
+同时我们可以通过graphic来生成texture创建sprite或tilingSprite
+```
+var sprite = new PIXI.Sprite(g.generateTexture());
+var tilingSprite = new PIXI.TilingSprite(g.generateTexture(), 1000, 1000);
+```
+
 ## 动画
 ```
 var animation = new PIXI.MovieClip(textureArray);
