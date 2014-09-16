@@ -18,3 +18,4 @@ PORT   STATE    SERVICE
 
 Nmap done: 1 IP address (1 host up) scanned in 4.46 seconds
 ```
+关于端口状态(STATE)，可以参照这里的文档：http://nmap.org/man/zh/man-port-scanning-basics.html
