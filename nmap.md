@@ -49,4 +49,7 @@ nmap -iL list.txt
 ### 排除某些ip
 ```
 nmap 192.168.1.0/24 --exclude 192.168.1.1-10
+
+# 排除文件
+nmap 192.168.1.0/24 --excludefile list.txt
 ```
