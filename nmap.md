@@ -19,3 +19,12 @@ PORT   STATE    SERVICE
 Nmap done: 1 IP address (1 host up) scanned in 4.46 seconds
 ```
 关于端口状态(STATE)，可以参照这里的文档：http://nmap.org/man/zh/man-port-scanning-basics.html
+
+### ip表达式
+```
+# 扫描192.168.1.1, 192.168.1.2, 192.168.1.3三个主机
+nmap 192.168.1.1,2,3
+
+# 扫描192.168.1.1至192.168.1.100共一百个主机
+nmap 192.168.1-100
+```
