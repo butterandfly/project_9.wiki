@@ -1,0 +1,20 @@
+### Begining
+扫描一个ip：
+```
+nmap 192.168.1.1
+```
+
+然后你就能看到该地址有哪些端口是打开的了：
+```
+Starting Nmap 6.25 ( http://nmap.org ) at 2014-09-16 21:40 CST
+Nmap scan report for 192.168.1.1
+Host is up (0.014s latency).
+Not shown: 996 closed ports
+PORT   STATE    SERVICE
+21/tcp filtered ftp
+22/tcp filtered ssh
+23/tcp open     telnet
+80/tcp open     http
+
+Nmap done: 1 IP address (1 host up) scanned in 4.46 seconds
+```
