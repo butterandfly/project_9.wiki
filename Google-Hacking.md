@@ -15,3 +15,8 @@ intitle: kenny eric
 ```
 allintitle: index of
 ```
+
+### url搜索
+```
+inurl:admin
+```
