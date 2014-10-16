@@ -112,3 +112,5 @@ stage.mousemove = stage.touchmove = function(e) {
 }
 ```
 
+## 关于anchor与pivot
+`anchor`属性计算百分比，`pivot`则是实际像数。DisplayObjectContainer（或者是已经addChild的sprite）中没有anchor属性，可以用pivot代替。
