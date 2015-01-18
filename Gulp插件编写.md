@@ -1,0 +1,1 @@
+https://github.com/gulpjs/gulp/blob/master/docs/writing-a-plugin/guidelines.md
