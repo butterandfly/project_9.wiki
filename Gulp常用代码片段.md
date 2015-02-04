@@ -23,6 +23,46 @@ gulp.task('sass', function() {
 });
 ```
 
+### minify css
+```javascript
+/**
+ * @type gulp-task
+ *
+ * @name minify-css
+ *
+ * @description
+ * 最小化css文件
+ */
+gulp.task('minify-css', function() {
+  gulp.src(path.join(sourceDir, 'main.css'))
+    .pipe(minifyCss({keepBreaks: true}))
+    .pipe(rename(function(path) {
+      path.basename = 'main.min';
+    }))
+    .pipe(gulp.dest(sourceDir));
+});
+```
+
+### uglify js
+```
+/**
+ * @type gulp-task
+ *
+ * @name uglify-js
+ *
+ * @description
+ * 最小化js文件
+ */
+gulp.task('uglify-js', function() {
+  gulp.src(path.join(sourceDir, 'main.js'))
+    .pipe(uglify())
+    .pipe(rename(function(path) {
+      path.basename = 'main.min';
+    }))
+    .pipe(gulp.dest(sourceDir));
+});
+```
+
 ### concat-js
 ```
 var concat = require('gulp-concat');
