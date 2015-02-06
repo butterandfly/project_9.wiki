@@ -27,4 +27,22 @@ webdriver-manager start
 
 # protractor参考
 
+### 测试alert
+```
+    it('should alert when the name input is empty', function() {
+      submitBtn.click();
+
+      var al = browser.switchTo().alert();
+      expect(al.getText()).toEqual('请填写名称');
+    });
+```
+
+### 选择子元素及统计个数
+```
+    it('should have 9 options', function() {
+      var carOptions = carSelect.all(by.tagName('option'));
+      expect(carOptions.count()).toBe(9);
+    });
+```
+
 # 测试进阶
