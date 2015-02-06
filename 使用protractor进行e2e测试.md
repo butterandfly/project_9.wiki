@@ -27,6 +27,13 @@ webdriver-manager start
 
 # protractor参考
 
+### 取消angular限定
+```
+  beforeEach(function() {
+    return browser.ignoreSynchronization = true;
+  });
+```
+
 ### 测试alert
 ```
     it('should alert when the name input is empty', function() {
