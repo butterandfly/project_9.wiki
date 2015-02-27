@@ -36,12 +36,11 @@ webdriver-manager start
 
 ### 测试alert
 ```
-    it('should alert when the name input is empty', function() {
-      submitBtn.click();
-
       var al = browser.switchTo().alert();
-      expect(al.getText()).toEqual('请填写名称');
-    });
+      al.then(function() {
+        expect(al.getText()).toEqual('请填写电话');
+        al.accept(); //确认alert，否则下面的页面测试会报错
+      });
 ```
 
 ### 选择子元素及统计个数
