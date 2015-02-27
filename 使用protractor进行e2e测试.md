@@ -52,3 +52,7 @@ webdriver-manager start
 ```
 
 # 测试进阶
+
+# 常见问题
+#### 测试时timeout？
+使用browser.driver的get方法而不是browser的get
