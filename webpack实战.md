@@ -19,3 +19,10 @@ module.exports = {
   ]
 }
 ```
+
+### require时直接使用全局（window）变量
+```
+  externals: [
+    "moment"
+  ],
+```
