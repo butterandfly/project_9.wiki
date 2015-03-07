@@ -1,3 +1,7 @@
+### 参考资料
+http://segmentfault.com/blog/jiyinyiyong/1190000002552008
+http://segmentfault.com/blog/jiyinyiyong/1190000002551952
+
 ### 自定义模块路径
 ```
 root: [path.join(__dirname, "bower_components"), path.join(__dirname, 'app_components')]
