@@ -1,6 +1,9 @@
 ### if-else
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_02.html
 
+### case
+http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_03.html
+
 ### File test operators
 http://tldp.org/LDP/abs/html/fto.html
 
