@@ -45,3 +45,7 @@ http://www.itworld.com/article/2693361/unix-tip-using-bash-s-regular-expressions
 ## Trouble Shooting
 ### 代码跟踪
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_03.html
+
+## 常用命令
+* wc
+* time 运行命令同事计算运行时间
