@@ -13,6 +13,8 @@ http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_03.html
 
 ### 循环
 http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-7.html
+http://www.tldp.org/LDP/abs/html/loops1.html
+c语言版本的for循环：http://www.cyberciti.biz/faq/linux-unix-applesox-bsd-bash-cstyle-for-loop/
 
 ## 特殊字符
 http://tldp.org/LDP/abs/html/special-chars.html
