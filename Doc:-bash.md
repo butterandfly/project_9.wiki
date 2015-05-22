@@ -79,3 +79,4 @@ http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_03.html
 * time 运行命令同事计算运行时间
 * bc 计算器
 * stat 显示文件或文件系统的信息
+* getopt与getopts 获取、解析参数
