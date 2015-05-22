@@ -1,3 +1,6 @@
+## String
+http://tldp.org/LDP/abs/html/string-manipulation.html
+
 ## I & O
 
 ### read
