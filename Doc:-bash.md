@@ -57,6 +57,9 @@ http://www.tldp.org/LDP/abs/html/comparison-ops.html
 http://wiki.bash-hackers.org/syntax/ccmd/conditional_expression
 http://www.itworld.com/article/2693361/unix-tip-using-bash-s-regular-expressions.html
 
+## Command Group
+http://www.gnu.org/software/bash/manual/html_node/Command-Grouping.html
+
 ## Trouble Shooting
 ### 代码跟踪
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_03.html
