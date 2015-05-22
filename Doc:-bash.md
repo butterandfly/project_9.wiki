@@ -19,6 +19,9 @@ http://tldp.org/LDP/abs/html/special-chars.html
 
 ## 特殊变量
 
+### Bash变量
+https://www.gnu.org/software/bash/manual/html_node/Bash-Variables.html
+
 ### 参数相关
 http://tldp.org/LDP/abs/html/othertypesv.html
 
