@@ -1,8 +1,23 @@
+## I & O
+
+### read
+http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_08_02.html
+
+## 顺序控制
+
 ### if-else
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_02.html
 
 ### case
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_03.html
+
+### 循环
+http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-7.html
+
+## 特殊字符
+http://tldp.org/LDP/abs/html/special-chars.html
+
+## Test Operators
 
 ### File test operators
 http://tldp.org/LDP/abs/html/fto.html
