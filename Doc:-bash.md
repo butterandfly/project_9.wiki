@@ -9,6 +9,13 @@ http://www.tldp.org/LDP/abs/html/numerical-constants.html
 ### 双括号结构
 http://www.tldp.org/LDP/abs/html/dblparens.html
 
+## Array
+http://wiki.bash-hackers.org/syntax/arrays
+http://www.tldp.org/LDP/abs/html/arrays.html
+
+### 基本操作：创建、查改和删除
+http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_10_02.html
+
 ## I & O
 
 ### read
@@ -58,3 +65,4 @@ http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_03.html
 * wc
 * time 运行命令同事计算运行时间
 * bc 计算器
+* stat 显示文件或文件系统的信息
