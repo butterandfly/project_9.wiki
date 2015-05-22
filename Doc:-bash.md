@@ -64,6 +64,9 @@ http://www.gnu.org/software/bash/manual/html_node/Command-Grouping.html
 ### Process Substitution
 http://tldp.org/LDP/abs/html/process-sub.html
 
+## Signals
+http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_12_01.html
+
 ## Trouble Shooting
 ### 代码跟踪
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_03.html
