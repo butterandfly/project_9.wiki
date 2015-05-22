@@ -17,6 +17,11 @@ http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-7.html
 ## 特殊字符
 http://tldp.org/LDP/abs/html/special-chars.html
 
+## 特殊变量
+
+### 参数相关
+http://tldp.org/LDP/abs/html/othertypesv.html
+
 ## Test Operators
 
 ### File test operators
