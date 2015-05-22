@@ -1,6 +1,14 @@
 ## String
 http://tldp.org/LDP/abs/html/string-manipulation.html
 
+## Numbers
+### 操作符
+http://www.tldp.org/LDP/abs/html/ops.html
+### 进制
+http://www.tldp.org/LDP/abs/html/numerical-constants.html
+### 双括号结构
+http://www.tldp.org/LDP/abs/html/dblparens.html
+
 ## I & O
 
 ### read
@@ -49,3 +57,4 @@ http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_03.html
 ## 常用命令
 * wc
 * time 运行命令同事计算运行时间
+* bc 计算器
