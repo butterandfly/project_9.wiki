@@ -73,6 +73,9 @@ http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_12_02.html#sect_12_02_02
 ## 作业控制命令
 http://www.tldp.org/LDP/abs/html/x9644.html
 
+## Named Pipes
+创建fifo的pipe
+
 * wait
 * kill
 
@@ -86,3 +89,4 @@ http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_03.html
 * bc 计算器
 * stat 显示文件或文件系统的信息
 * getopt与getopts 获取、解析参数；比较：http://hiaero.net/getopts-versus-getopt/
+* mktemp 创建临死文件
