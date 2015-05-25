@@ -70,6 +70,12 @@ http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_12_01.html
 ### Traps
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_12_02.html#sect_12_02_02
 
+## 作业控制命令
+http://www.tldp.org/LDP/abs/html/x9644.html
+
+* wait
+* kill
+
 ## Trouble Shooting
 ### 代码跟踪
 http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_03.html
