@@ -18,8 +18,25 @@ sudo npm install -g mocha
 npm install chai
 ```
 
+可以使用专门的yo插件来生成测试文件模板：generator-create-test。安装：
+
+```
+npm install -g yo
+npm install -g generator-create-test
+```
+
 ## 编写测试文件
-在项目目录下创建一个名为"test"的目录，然后在里面创建一个"test.js"；测试代码写在"test.js"内。下面是mocha官网上的一段用例：
+
+然后就可以用`yo create-test`来生成一个测试文件模板：
+
+```
+yo create-test testDemo
+
+// testDemo.js
+```
+
+修改testDemo.js：
+
 ```javascript
 var assert = require("assert")
 describe('Array', function(){
@@ -31,3 +48,5 @@ describe('Array', function(){
   })
 })
 ```
+
+运行：`mocha testDemo.js`
