@@ -1,8 +1,10 @@
+```
 mocha官网：http://visionmedia.github.io/mocha/
 一个不错的教程：http://code.tutsplus.com/tutorials/testing-in-nodejs--net-35018
 使用makefile：http://fengmk2.cnpmjs.org/ppt/unittest-and-bdd-in-nodejs-with-mocha.html
 使用makefile2：http://www.lescentslignes.com/makefiles-in-node.html
 makefile3：http://oxy.fi/2013/02/03/how-to-use-makefiles-in-your-web-projects/
+```
 
 ## 准备
 首先你当然要安装mocha：
