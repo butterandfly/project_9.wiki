@@ -1,5 +1,6 @@
 ```
 mocha官网：http://visionmedia.github.io/mocha/
+chai API: http://chaijs.com/api/
 一个不错的教程：http://code.tutsplus.com/tutorials/testing-in-nodejs--net-35018
 使用makefile：http://fengmk2.cnpmjs.org/ppt/unittest-and-bdd-in-nodejs-with-mocha.html
 使用makefile2：http://www.lescentslignes.com/makefiles-in-node.html
@@ -12,7 +13,7 @@ makefile3：http://oxy.fi/2013/02/03/how-to-use-makefiles-in-your-web-projects/
 sudo npm install -g mocha
 ```
 
-你很可能还需要chai来使用一些可读性更高的方法：
+你需要专门的语法模块来方便测试，例如chai：
 ```
 npm install chai
 ```
