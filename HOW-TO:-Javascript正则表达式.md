@@ -1,4 +1,4 @@
-参考：
+参考：https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions
 
 ### 使用string的match方法
 
