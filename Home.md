@@ -8,6 +8,8 @@
 
 [HOW TO: 使用mocha进行测试](https://github.com/butterandfly/project_9/wiki/HOW-TO:-%E4%BD%BF%E7%94%A8mocha%E8%BF%9B%E8%A1%8C%E6%B5%8B%E8%AF%95)
 
+[DOC: javascript模拟事件](https://github.com/butterandfly/project_9/wiki/DOC:-javascript%E6%A8%A1%E6%8B%9F%E4%BA%8B%E4%BB%B6)
+
 ## Node
 [HOW TO: 使用node inspector调试node代码](https://github.com/butterandfly/project_9/wiki/HOW-TO:-%E4%BD%BF%E7%94%A8node-inspector%E8%B0%83%E8%AF%95node%E4%BB%A3%E7%A0%81)
 
