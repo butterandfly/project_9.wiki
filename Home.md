@@ -15,6 +15,8 @@
 
 [HOW TO: javascript编写事件](https://github.com/butterandfly/project_9/wiki/HOW-TO:-javascript%E7%BC%96%E5%86%99%E4%BA%8B%E4%BB%B6)
 
+[DOC: buffer](https://github.com/butterandfly/project_9/wiki/DOC:-buffer)
+
 ## Cubes
 [HOW TO: 使用jekyll对github pages进行本地测试](https://github.com/butterandfly/project_9/wiki/HOW-TO:-%E4%BD%BF%E7%94%A8jekyll%E5%AF%B9github-pages%E8%BF%9B%E8%A1%8C%E6%9C%AC%E5%9C%B0%E6%B5%8B%E8%AF%95)
 
