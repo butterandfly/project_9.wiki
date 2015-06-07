@@ -10,6 +10,10 @@ https://iojs.org/en/es6.html
 ### Generator
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function*
 
+http://es6.ruanyifeng.com/#docs/generator
+
+http://www.html-js.com/article/A-day-to-learn-JavaScript-to-replace-the-callback-function-with-ES6-Generator
+
 ### Promise
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
