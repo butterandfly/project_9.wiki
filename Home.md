@@ -4,6 +4,8 @@
 ## Javascript
 [Doc: javascript](https://github.com/butterandfly/project_9/wiki/Doc:-javascript)
 
+[Doc: ES6](https://github.com/butterandfly/project_9/wiki/Doc:-ES6)
+
 [HOW TO: Javascript正则表达式](https://github.com/butterandfly/project_9/wiki/HOW-TO:-Javascript%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F)
 
 [HOW TO: 使用mocha进行测试](https://github.com/butterandfly/project_9/wiki/HOW-TO:-%E4%BD%BF%E7%94%A8mocha%E8%BF%9B%E8%A1%8C%E6%B5%8B%E8%AF%95)
