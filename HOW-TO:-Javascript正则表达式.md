@@ -15,3 +15,17 @@ console.log(getEpisodesByString('balbal第11集efjiejfi'));
 console.log(getEpisodesByString('balbal第11efjiejfi'));
 // 输出null
 ```
+
+### 匹配多行
+
+* 使用`m`来开启多行匹配
+* `.`不能匹配换行，匹配所有字符可使用`\s\S`
+
+可查看：http://stackoverflow.com/questions/1979884/how-to-use-javascript-regex-over-multiple-lines
+
+例子：
+```
+var ss= "<pre>aaaa\nbbb\nccc</pre>ddd";
+var arr= ss.match( /<pre[\s\S]*?<\/pre>/gm );
+alert(arr);     // <pre>...</pre> :)
+```
