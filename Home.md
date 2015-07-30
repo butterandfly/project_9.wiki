@@ -21,6 +21,9 @@
 
 [DOC: phantomjs](https://github.com/butterandfly/project_9/wiki/DOC:-phantomjs)
 
+#### 性能
+* [Performance Tips for JavaScript in V8](http://www.html5rocks.com/en/tutorials/speed/v8/)
+
 ## DB
 [DOC: MongoDB](https://github.com/butterandfly/project_9/wiki/DOC:-MongoDB)
 
