@@ -27,6 +27,7 @@ NAS的核心功能包括：
 * 安装与设置samba，别忘记向samba添加用户
 * 重启、开启samba
 * 使用mac等连接samba服务器
+* samba的配置文件在：`/etc/samba/smb.conf`
 
 ## 文件备份
 研究中......
