@@ -21,3 +21,6 @@ address 192.168.1.88
 netmask 255.255.255.0
 gateway 192.168.1.1
 ```
+
+## 搭建NAS（数据中心）
+[树莓派搭建NAS](https://github.com/butterandfly/project_9/wiki/%E6%A0%91%E8%8E%93%E6%B4%BE%E6%90%AD%E5%BB%BANAS)
