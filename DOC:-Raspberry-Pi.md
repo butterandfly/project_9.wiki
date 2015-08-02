@@ -8,6 +8,9 @@ nmap  -sP 192.168.1.0/24
 
 ## 基础设置
 
+### Locales
+[How to set up a clean UTF-8 environment in Linux](http://perlgeek.de/en/article/set-up-a-clean-utf8-environment)
+
 ### 网络
 
 #### 设置静态ip
