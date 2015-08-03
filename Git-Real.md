@@ -1,5 +1,3 @@
-# Code School上的git教程研究
-
 ## Git Real
 
 ### Level 1
